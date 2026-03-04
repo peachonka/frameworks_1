@@ -12,7 +12,7 @@ public static class RequestId
 
     public static string GetOrCreate(HttpContext context)
     {
-        if (context.StudyTasks.TryGetValue(StudyTaskKey, out var existing) && existing is string s && s.Length > 0)
+        if (context.Items.TryGetValue(StudyTaskKey, out var existing) && existing is string s && s.Length > 0)
             return s;
 
         var candidate = context.Request.Headers[HeaderName].FirstOrDefault();
@@ -20,7 +20,7 @@ public static class RequestId
             ? candidate!
             : Guid.NewGuid().ToString("N");
 
-        context.StudyTasks[StudyTaskKey] = requestId;
+        context.Items[StudyTaskKey] = requestId;
         context.Response.Headers[HeaderName] = requestId;
 
         return requestId;

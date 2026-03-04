@@ -2,7 +2,7 @@ using StudyCatalog.MinWebService.Domain;
 
 namespace StudyCatalog.MinWebService.Services;
 
-public interface IStudyTaskRepository
+public interface ITaskRepository
 {
     IReadOnlyCollection<StudyTask> GetAll();
 

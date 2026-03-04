@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "Cp7ofJjF4vc=",
+  "dgSpecHash": "y93xlH0JM7M=",
   "success": true,
-  "projectFilePath": "C:\\Users\\burnf\\Downloads\\Шаблон_Практика_1_Мини_веб_служба\\src\\StudyCatalog.MinWebService\\StudyCatalog.MinWebService.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\never\\OneDrive\\Документы\\6 семестр\\Фреймворки\\Практическая_1\\StudyCatalog.MinWebService.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\never\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.24\\microsoft.netcore.app.ref.8.0.24.nupkg.sha512",
+    "C:\\Users\\never\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.24\\microsoft.windowsdesktop.app.ref.8.0.24.nupkg.sha512",
+    "C:\\Users\\never\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.24\\microsoft.aspnetcore.app.ref.8.0.24.nupkg.sha512",
+    "C:\\Users\\never\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.24\\microsoft.netcore.app.host.win-x64.8.0.24.nupkg.sha512"
+  ],
   "logs": []
 }

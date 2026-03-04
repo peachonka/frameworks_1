@@ -8,32 +8,24 @@
     "net8.0": []
   },
   "packageFolders": {
-    "C:\\Users\\burnf\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\never\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\burnf\\Downloads\\Шаблон_Практика_1_Мини_веб_служба\\src\\StudyCatalog.MinWebService\\StudyCatalog.MinWebService.csproj",
+      "projectUniqueName": "C:\\Users\\never\\OneDrive\\Документы\\6 семестр\\Фреймворки\\Практическая_1\\StudyCatalog.MinWebService.csproj",
       "projectName": "StudyCatalog.MinWebService",
-      "projectPath": "C:\\Users\\burnf\\Downloads\\Шаблон_Практика_1_Мини_веб_служба\\src\\StudyCatalog.MinWebService\\StudyCatalog.MinWebService.csproj",
-      "packagesPath": "C:\\Users\\burnf\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\burnf\\Downloads\\Шаблон_Практика_1_Мини_веб_служба\\src\\StudyCatalog.MinWebService\\obj\\",
+      "projectPath": "C:\\Users\\never\\OneDrive\\Документы\\6 семестр\\Фреймворки\\Практическая_1\\StudyCatalog.MinWebService.csproj",
+      "packagesPath": "C:\\Users\\never\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\never\\OneDrive\\Документы\\6 семестр\\Фреймворки\\Практическая_1\\obj\\",
       "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
-        "C:\\Users\\burnf\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        "C:\\Users\\never\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net8.0"
       ],
       "sources": {
-        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -52,7 +44,7 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.200"
+      "SdkAnalysisLevel": "10.0.100"
     },
     "frameworks": {
       "net8.0": {
@@ -68,6 +60,24 @@
         ],
         "assetTargetFallback": true,
         "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[8.0.24, 8.0.24]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Host.win-x64",
+            "version": "[8.0.24, 8.0.24]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[8.0.24, 8.0.24]"
+          },
+          {
+            "name": "Microsoft.WindowsDesktop.App.Ref",
+            "version": "[8.0.24, 8.0.24]"
+          }
+        ],
         "frameworkReferences": {
           "Microsoft.AspNetCore.App": {
             "privateAssets": "none"
@@ -76,7 +86,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.103/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
