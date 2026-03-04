@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("StudyCatalog.MinWebService")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d851aa3096ca3af16043edc2af5ccaf52855e613")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+af4f701ab6ed6751d11afbdcea2bae7e59bec6d6")]
 [assembly: System.Reflection.AssemblyProductAttribute("StudyCatalog.MinWebService")]
 [assembly: System.Reflection.AssemblyTitleAttribute("StudyCatalog.MinWebService")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

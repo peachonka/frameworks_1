@@ -1,0 +1,11 @@
+{
+    "terminal.integrated.shellArgs.windows": [
+        "-NoExit",
+        "-Command",
+        "chcp 65001"
+    ],
+    "terminal.integrated.defaultProfile.windows": "PowerShell",
+    "terminal.integrated.env.windows": {
+        "PSModulePath": "${env:PSModulePath}"
+    }
+}
